@@ -1,0 +1,14 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environments (Even if you use Docker, this is good habit)
+venv/
+env/
+
+# Secrets (Never upload passwords!)
+.env
+
+# Logs and OS Junk
+*.log
+.DS_Store
